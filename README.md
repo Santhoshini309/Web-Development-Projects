@@ -16,9 +16,27 @@
 
 This repository contains a collection of frontend website recreation projects developed using HTML5, CSS3, and JavaScript.
 
-Each project recreates the interface and visual layout of a popular website or platform. The projects are organized into separate folders containing their respective HTML files, stylesheets, images, and other supporting assets.
+Each project recreates the interface and visual layout of a popular website or platform. The projects are organized into separate folders containing their respective HTML files, stylesheets, images, and supporting assets.
 
-The main objective is to strengthen practical frontend development skills, improve UI design knowledge, understand website layouts, and gain hands-on experience building web interfaces.
+The primary objective is to strengthen practical frontend development skills, improve UI design knowledge, understand website layouts, and gain hands-on experience building web interfaces.
+
+---
+
+## Project Overview
+
+This repository currently contains seven frontend website recreation projects.
+
+| No. | Project Name | Technologies | Live Demo |
+|---|---|---|---|
+| 1 | Spotify Clone | HTML, CSS, JavaScript | Coming Soon |
+| 2 | Facebook Clone | HTML, CSS, JavaScript | Coming Soon |
+| 3 | CDNJS Clone | HTML, CSS, JavaScript | Coming Soon |
+| 4 | NPM Clone | HTML, CSS, JavaScript | Coming Soon |
+| 5 | Magicpin Clone | HTML, CSS, JavaScript | Coming Soon |
+| 6 | Rapido Clone | HTML, CSS, JavaScript | Coming Soon |
+| 7 | Ray Romano Contracting | HTML, CSS, JavaScript | Coming Soon |
+
+---
 
 ## Projects
 
@@ -28,11 +46,15 @@ A frontend recreation of the Spotify music streaming platform, focusing on its u
 
 **Technologies:** HTML5, CSS3, JavaScript
 
+**Project Folder:** `Spotify/`
+
 ### 2. Facebook Clone
 
 A frontend recreation of the Facebook website interface, focusing on page structure, styling, and visual presentation.
 
 **Technologies:** HTML5, CSS3, JavaScript
+
+**Project Folder:** `Facebook/`
 
 ### 3. CDNJS Clone
 
@@ -40,11 +62,15 @@ A recreation of the CDNJS website interface to practice frontend layouts, conten
 
 **Technologies:** HTML5, CSS3, JavaScript
 
+**Project Folder:** `Cdnjs/`
+
 ### 4. NPM Clone
 
 A frontend recreation of the NPM website interface, focusing on its layout, design, and presentation.
 
 **Technologies:** HTML5, CSS3, JavaScript
+
+**Project Folder:** `NPM/`
 
 ### 5. Magicpin Clone
 
@@ -52,17 +78,25 @@ A recreation of the Magicpin website interface, focusing on its visual layout, s
 
 **Technologies:** HTML5, CSS3, JavaScript
 
+**Project Folder:** `Magicpin/`
+
 ### 6. Rapido Clone
 
 A frontend recreation of the Rapido website, focusing on its homepage structure, service presentation, and visual design.
 
 **Technologies:** HTML5, CSS3, JavaScript
 
+**Project Folder:** `Rapido/`
+
 ### 7. Ray Romano Contracting Website
 
 A recreation of the Ray Romano Contracting website to practice frontend website development, page layouts, image presentation, and styling.
 
 **Technologies:** HTML5, CSS3, JavaScript
+
+**Project Folder:** `Ray-Romano-Contracting/`
+
+---
 
 ## Technologies Used
 
@@ -74,6 +108,8 @@ A recreation of the Ray Romano Contracting website to practice frontend website 
 | Git | Version control |
 | GitHub | Source code management and hosting |
 | Visual Studio Code | Development environment |
+
+---
 
 ## Repository Structure
 
@@ -115,12 +151,15 @@ Web-Development-Projects/
 │   ├── index.html
 │   └── style.css
 │
-└── README.md
+├── README.md
+└── LICENSE (if added)
 ```
 
 Each project folder contains its own HTML file, CSS stylesheet, and supporting assets.
 
-**Note:** The folder name `Assests` is retained as it appears in the existing project structure.
+**Note:** The folder name `Assests` is retained to reflect the existing project structure.
+
+---
 
 ## How to Run the Projects
 
@@ -161,6 +200,8 @@ You can either:
 
 The selected website recreation will open in your browser.
 
+---
+
 ## Key Features
 
 - Seven individual frontend website recreation projects.
@@ -171,6 +212,8 @@ The selected website recreation will open in your browser.
 - JavaScript-based frontend functionality.
 - Organized project-specific assets.
 - Simple local execution without backend configuration.
+
+---
 
 ## Key Learning Outcomes
 
@@ -185,15 +228,20 @@ Through these projects, I gained practical experience in:
 - Organizing multiple projects in a single repository.
 - Using Git and GitHub for version control and project management.
 
+---
+
 ## Future Enhancements
 
 - Improve responsive layouts for mobile, tablet, and desktop screens.
 - Add more interactive functionality using JavaScript.
 - Improve accessibility and user experience.
 - Optimize website performance and code organization.
+- Add screenshots and live demo links for all projects.
 - Add more frontend website recreation projects.
 - Explore modern frontend frameworks and libraries such as React.
 - Improve reusable components and maintainability.
+
+---
 
 ## Developer
 
@@ -202,6 +250,7 @@ Through these projects, I gained practical experience in:
 Aspiring Java Full Stack Developer | CSE (Data Science)
 
 **Technical Interests:**
+
 - Java Development
 - Full Stack Development
 - Frontend Development
